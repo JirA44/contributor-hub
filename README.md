@@ -1,3 +1,13 @@
+## Français
+
+Plateforme destinée aux contributeurs du projet Midnight pour centraliser les contributions communautaires. Exemple : consulter les ressources du dépôt et suivre le processus de contribution indiqué.
+
+## English
+
+A platform for contributors to the Midnight project to organize community contributions. Example: review the repository resources and follow its contribution process.
+
+---
+
 # 👥 Contributor Hub
 
 The **Contributor Hub** is the central collaborative platform for gathering and managing community-driven contributions within the `midnightntwrk` organization. It serves as the primary entry point for proposing new content, requesting features, reporting issues, or ideating for dApps on the Midnight Network.
